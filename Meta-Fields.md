@@ -25,4 +25,5 @@ However, you are also able to select the default output of those fields on a doc
 ## Inheritance
 You are also able to inherit document type settings from another document type. By clicking "Select Inheritance", you can choose another document type that has SEO settings enabled. It'll then use the settings from that other document type. You do have the ability to override those settings and to use the inherited value in your settings.
 
-
+## Adding your own fields.
+TODO: Add how to do this!
